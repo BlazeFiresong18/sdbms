@@ -1,0 +1,53 @@
+.marks-page {
+  padding: 2rem;
+}
+
+.marks-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.marks-page h1 {
+  margin: 0;
+  color: #333;
+}
+
+.marks-page .filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.marks-table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.marks-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.marks-table thead {
+  background: #667eea;
+  color: white;
+}
+
+.marks-table th,
+.marks-table td {
+  padding: 1rem;
+  text-align: left;
+}
+
+.marks-table tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+.marks-table tbody tr:hover {
+  background: #f5f5f5;
+}
+
